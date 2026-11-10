@@ -116,3 +116,5 @@ rockylinux_10_10_x86_64_default.tar.xz
 rockylinux_10_10_x86_64_cloud.tar.xz
 fedora_45_45_x86_64_default.tar.xz
 fedora_45_45_x86_64_cloud.tar.xz
+opensuse_16.1_16.1_x86_64_default.tar.xz
+opensuse_16.1_16.1_x86_64_cloud.tar.xz
