@@ -118,3 +118,5 @@ fedora_45_45_x86_64_default.tar.xz
 fedora_45_45_x86_64_cloud.tar.xz
 opensuse_16.1_16.1_x86_64_default.tar.xz
 opensuse_16.1_16.1_x86_64_cloud.tar.xz
+alpine_3.25_3.25_x86_64_default.tar.xz
+alpine_3.25_3.25_x86_64_cloud.tar.xz
